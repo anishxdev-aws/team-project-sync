@@ -1,3 +1,1 @@
-Project Name: DevOps Learning Project
-This project focuses on learning Git and GitHub.
-It includes practicing Linux commands and version control.
+updated the content
